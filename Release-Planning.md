@@ -24,5 +24,5 @@
 - As an user I want to be able to vote on the naturalness of the speaker after viewing the file
 
 # Sprint 5
--As an admin I want voting to be exported to a file
--As an admin I want the c3d display to be scaled
+- As an admin I want voting to be exported to a file
+- As an admin I want the c3d display to be scaled
