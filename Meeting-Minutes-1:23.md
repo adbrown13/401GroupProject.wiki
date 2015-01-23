@@ -1,0 +1,5 @@
+- Finalized the requirements document, made into PDF
+- Set Trello board to public
+- All group members are now Admins for our groups Trello board
+- Clarified if Trello screenshot counts as a story map (it does)
+- Added story points to Release planning
