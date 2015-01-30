@@ -1,6 +1,9 @@
 # Dev Meeting
+
 Checked that we are done sprint 0
+
 Made iteration plan for sprint 1
+
 - Ashley will be doing the initial set up of library
 - Ashley will be getting c3d files to display by first friday
 - everyone else will import display library after Ashley is done
@@ -11,7 +14,9 @@ Made iteration plan for sprint 1
 Set meeting schedule for the rest of the semester
 
 # Client Meeting
+
 Went over requirment doc with client
+
 - all blocks should be both randomized internally and externally
 - no media buttons
 - add admin mode
