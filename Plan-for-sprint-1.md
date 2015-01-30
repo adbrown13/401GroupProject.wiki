@@ -1,6 +1,6 @@
-Initial set up of the environment and set up of c3d library will be done by Ashley Fegan
+**Initial set up of the environment and set up of c3d library will be done by Ashley Fegan**
 
-In the second week, all members will be expected to set up their environments and library (2 points overall)
+**In the second week, all members will be expected to set up their environments and library (2 points overall)**
 
 # User Story 1
 
