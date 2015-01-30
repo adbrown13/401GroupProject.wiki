@@ -21,4 +21,7 @@ Went over requirment doc with client
 - no media buttons
 - add admin mode
 - export feedback to excel
+
 Client might be here in person for the next meeting
+
+Will be presenting what we have at the end done by the next client meeting
