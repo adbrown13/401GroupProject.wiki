@@ -1,6 +1,6 @@
-Feb. 4th
+# Feb. 4th
 
-Feedback from the TA and general fixes:
+# Feedback from the TA and general fixes:
 
 Added "normal mode" to the glossary
 
@@ -31,7 +31,7 @@ that voting takes    place after the display of each file
 
 14. updated gui mockup with startup screen and exit buttons and clarified navigation
 
-Team 3.
+# Team 3.
 
 3. specified story point values in release planning
 
@@ -44,7 +44,7 @@ Team 3.
 26. clarification of "admin" and "normal mode"
 
 
-team 4 covered above:
+# team 4 covered above:
 
 0. label user stories
 
@@ -73,7 +73,7 @@ team 4 covered above:
 31. Already in glossary
 
 
-Team 7.
+# Team 7.
 1. Added C3D to glossary
 2. Plan to discuss with client the expansion of admin mode
 3. Specifying data is from a "predetermined" location
@@ -90,6 +90,3 @@ Team 7.
 14. re-written
 15. re-drawn
 16. clarified
-
-
-
