@@ -53,9 +53,9 @@ that voting takes    place after the display of each file
 
 8. fixed by re-wording and clarifying the randomization user stories
 
-9.fixed by re-wording and clarifying the randomization user stories
+9. fixed by re-wording and clarifying the randomization user stories
 
-10.fixed by re-wording and clarifying the randomization user stories
+10. fixed by re-wording and clarifying the randomization user stories
 
 11. dealt with by changing "speaker" to "recorded individual"
 
