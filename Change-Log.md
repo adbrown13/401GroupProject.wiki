@@ -37,9 +37,13 @@ that voting takes    place after the display of each file
 
 1. changed user story 1
 
-1-2-4. changed "accept to "read"
+1. changed "accept to "read"
+
+2. changed "accept to "read"
 
 3. specified story point values in release planning
+
+4. changed "accept to "read"
 
 5. clarified by specifying that location is predetermined
 
@@ -47,9 +51,13 @@ that voting takes    place after the display of each file
 
 7. modified wording of user story 3 to be more clear
 
-8-9-10. fixed by re-wording and clarifying the randomization user stories
+8. fixed by re-wording and clarifying the randomization user stories
 
-11-12. dealt with by changing "speaker" to "recorded individual"
+9.fixed by re-wording and clarifying the randomization user stories
+
+10.fixed by re-wording and clarifying the randomization user stories
+
+11. dealt with by changing "speaker" to "recorded individual"
 
 12. user stories 1, 2 and 4 encompass their suggestion
 
@@ -61,11 +69,33 @@ that voting takes    place after the display of each file
 
 16. misunderstanding that the client wants pop-up
 
-17-18-19-20-21-22-23-24-25. All fixed by re-doing the story boarding
+17. fixed by re-doing the story boarding
+
+18. fixed by re-doing the story boarding
+
+19. fixed by re-doing the story boarding
+
+20. fixed by re-doing the story boarding
+
+21. fixed by re-doing the story boarding
+
+22. fixed by re-doing the story boarding
+
+23. fixed by re-doing the story boarding
+
+24. fixed by re-doing the story boarding
+
+25. fixed by re-doing the story boarding
 
 26. clarification of "admin" and "normal mode"
 
-27-28-29-30. All done by re-doing storyboard
+27. done by re-doing storyboard
+
+28. done by re-doing storyboard
+
+29. done by re-doing storyboard
+
+30. done by re-doing storyboard
 
 31. Already in glossary
 
