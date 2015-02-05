@@ -35,9 +35,7 @@ that voting takes    place after the display of each file
 
 0. label user stories
 
-1. changed user story 1
-
-1. changed "accept to "read"
+1. changed user story 1, and changed "accept to "read"
 
 2. changed "accept to "read"
 
