@@ -11,6 +11,7 @@ Made iteration plan for sprint 1
 - Dylan will draw GUI sketches by first friday
 - Mickael will have some GUI created by second wednesday
 - Shawn will be pair programming with Mickael
+
 Set meeting schedule for the rest of the semester
 
 # Client Meeting
