@@ -1,6 +1,8 @@
 User stories are written in order of priorities.
 Point system is based of 1 point = 1 day of work
 
+US: Syncing audio and visual is dependent on getting audio data from client with audible beep to signal where to sync
+
 # Sprint 0
 - Mock-up GUI's (Completed).
 - Choose Matlab or Python2.7 (Completed).
