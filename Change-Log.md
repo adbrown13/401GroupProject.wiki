@@ -2,6 +2,8 @@
 Added "- Additional User Story (scope creep): As an Admin I want lines drawn between labeled dots on the c3d"
 to sprint two in release planning
 
+Added point to the release plan that syncing is not possible before receiving proper audio data from client
+
 
 # Feb. 4th
 
