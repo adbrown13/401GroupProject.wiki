@@ -15,6 +15,7 @@ Point system is based of 1 point = 1 day of work
 # Sprint 2 File playback
 - US3: As an admin in admin mode I want to choose between 3 playback modes (Audio, visual, both). (5 points)
 - US4: As an admin I want to be able to playback c3d and wav at the same time. (2 points)
+- Additional User Story (scope creep): As an Admin I want lines drawn between labeled dots on the c3d
 
 # Sprint 3 Testing environment
 - US5: As a tester I want the order of the files displayed to be randomized. (2 points)
