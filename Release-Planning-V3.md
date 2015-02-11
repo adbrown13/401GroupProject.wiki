@@ -1,3 +1,5 @@
+Updated Feb 11th.
+
 User stories are written in order of priorities.
 Point system is based of 1 point = 1 day of work
 
