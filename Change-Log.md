@@ -1,3 +1,8 @@
+# Feb. 11th
+Added "- Additional User Story (scope creep): As an Admin I want lines drawn between labeled dots on the c3d"
+to sprint two in release planning
+
+
 # Feb. 4th
 
 # Feedback from the TA and general fixes:
