@@ -13,3 +13,20 @@ play c3d and wav at the same time - (not syncing, that depends on proper audio d
 ### Scope Creep: Ashley
 
 figure out how to do the lines between the label points (Ashley)
+
+
+
+
+
+
+US1*: Ashley
+
+combine c3d and wav into mp4
+
+US2*: Shawn
+
+play mp4 with both audio/video and with just video
+
+US3*: Colin
+
+play mp4 with audio only
