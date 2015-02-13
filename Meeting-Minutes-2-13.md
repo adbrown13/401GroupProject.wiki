@@ -12,3 +12,5 @@ Change gender voting to male/female/unsure
 Application should be fullscreen
 
 Maybe no longer need admin mode (must investigate)
+
+Change all the things
