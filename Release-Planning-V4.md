@@ -19,7 +19,7 @@ US: Syncing audio and visual is dependent on getting audio data from client with
 # Sprint 2 File playback
 - US3: As an admin in admin mode I want to choose between 3 playback modes (Audio, visual, both). (5 points)(Completed)
 - US4: As an admin I want to be able to playback c3d and wav at the same time. (2 points)(Completed)
-- Additional User Story (scope creep): As an Admin I want lines drawn between labeled dots on the c3d(Not Completed, moving to next sprint)
+- Additional User Story (scope creep): As an Admin I want lines drawn between labeled dots on the c3d(Completed)
 
 # Sprint 3 Testing environment
 - US5: As a tester I want the order of the files displayed to be randomized. (2 points)
