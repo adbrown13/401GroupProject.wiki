@@ -19,6 +19,10 @@ US: Syncing audio and visual is dependent on getting audio data from client with
 # Sprint 2 File playback
 - US3: As an admin in admin mode I want to choose between 3 playback modes (Audio, visual, both). (5 points)(Completed)
 - US4: As an admin I want to be able to playback c3d and wav at the same time. (2 points)(Completed)
+- US15 (New user Story): As a system user I want to be able to play avi with just video. (1 point)(Completed)  
+- US16 (New user Story): As a system user I want to be able to play avi with audio only. (1 point)(Completed)  
+- US14 (New user Story): As a system user I want to be able to play avi with both audio/video. (1 point)(Completed)
+- US13 (New user Story): As an admin I want to be able to combine c3d and wav into avi files prior to the testing. (1 point)(Completed)
 
 
 # Sprint 3 Testing environment
