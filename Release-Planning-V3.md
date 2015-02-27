@@ -14,11 +14,11 @@ US: Syncing audio and visual is dependent on getting audio data from client with
 # Sprint 1 Loading files into the system
 - US1: As a system user I want the system to play c3d files read from a predetermined location. (4 points)(Completed)
 - US2: As a a system user I want the system to play wav files read from a predetermined location. (1 point)
-
+(Completed)
 
 # Sprint 2 File playback
-- US3: As an admin in admin mode I want to choose between 3 playback modes (Audio, visual, both). (5 points)
-- US4: As an admin I want to be able to playback c3d and wav at the same time. (2 points)
+- US3: As an admin in admin mode I want to choose between 3 playback modes (Audio, visual, both). (5 points)(Completed)
+- US4: As an admin I want to be able to playback c3d and wav at the same time. (2 points)(Completed)
 - Additional User Story (scope creep): As an Admin I want lines drawn between labeled dots on the c3d
 
 # Sprint 3 Testing environment
