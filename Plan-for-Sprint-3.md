@@ -21,3 +21,9 @@ As a tester I want the order of displaying the category to be randomized
 From: 3/4	To: 3/11
 
 As a tester I want 10% of the total number of files to be repeated
+
+### US18: Ashley – 16 Hours
+
+From: 2/28	To: 3/11
+
+As an Admin I want lines drawn between labeled dots on the c3d
