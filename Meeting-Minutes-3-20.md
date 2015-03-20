@@ -7,10 +7,10 @@ Timestamp and fix admin
 start end of sprint doc
 
 ### Mickael
-fixing random
+packaging
 
 ### Shawn
 run in fullscreen
 
 ### Colin
-packaging
+fixing random
