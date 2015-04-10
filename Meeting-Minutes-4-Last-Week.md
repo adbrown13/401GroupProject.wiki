@@ -6,7 +6,7 @@ Ashley and Dylan will code
 Everything done by midnight Thursday
 
 ### Meeting 2:
-Practice mode done
-Client CSV column for file viewing added
-Presentation Done
-Project exporting done
+- Practice mode done
+- Client CSV column for file viewing added
+- Presentation Done
+- Project exporting done
